@@ -7,7 +7,7 @@ The project evaluates answer accuracy, retrieval quality, factual support, robus
 ## Kaggle Notebook
 
 The original notebook is available on [Kaggle](https://www.kaggle.com/code/utkarshjain76/rag-vs-fine-tuning-which-makes-llms-smarter).
-
+ 
 ## About the Project
 
 RAG and fine-tuning are two widely used approaches for adapting Large Language Models (LLMs) to specialized domains. However, choosing between them requires more than comparing answer accuracy.
