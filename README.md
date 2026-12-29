@@ -6,7 +6,7 @@ The project evaluates answer accuracy, retrieval quality, factual support, robus
 
 ## Kaggle Notebook
 
-The original notebook is available on [Kaggle](https://www.kaggle.com/code/utkarshjain76/rag-vs-fine-tuning-which-makes-llms-smarter). 
+The original notebook is available on [Kaggle](https://www.kaggle.com/code/utkarshjain76/rag-vs-fine-tuning-which-makes-llms-smarter). This notebook will give you more detailed output explanation.
  
 ## About the Project
 
