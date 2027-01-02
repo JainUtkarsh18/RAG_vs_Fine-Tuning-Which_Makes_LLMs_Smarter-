@@ -3,7 +3,7 @@
 A controlled benchmark comparing **Retrieval-Augmented Generation (RAG), Supervised Fine-Tuning (SFT), and Hybrid RAG + Fine-Tuning** for domain-specific question answering.
 
 The project evaluates answer accuracy, retrieval quality, factual support, robustness, and computational efficiency using biomedical research questions.
-
+ 
 ## Kaggle Notebook
 
 The original notebook is available on [Kaggle](https://www.kaggle.com/code/utkarshjain76/rag-vs-fine-tuning-which-makes-llms-smarter). This notebook will give you more detailed output explanation.
